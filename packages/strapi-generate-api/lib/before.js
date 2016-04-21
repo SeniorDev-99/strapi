@@ -29,7 +29,6 @@ module.exports = function (scope, cb) {
   _.defaults(scope, {
     id: scope.args[0],
     idPluralized: pluralize.plural(scope.args[0]),
-    attributes: _.slice(scope.args, 1),
     environment: process.NODE_ENV || 'development'
   });
 
