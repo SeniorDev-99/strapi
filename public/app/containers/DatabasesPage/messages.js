@@ -1,13 +1,13 @@
 /*
- * DatabasesPage Messages
+ * LanguagesPage Messages
  *
- * This contains all the text for the DatabasesPage component.
+ * This contains all the text for the LanguagesPage component.
  */
 import { defineMessages } from 'react-intl';
 
 export default defineMessages({
-  header: {
-    id: 'app.components.DatabasesPage.header',
-    defaultMessage: 'This is the Databases page of the Settings Manager plugin!',
+  rightSectionDescription: {
+    id: 'settings-manager.components.DatabasesPage.rightSectionDescription',
+    defaultMessage: 'Configure your databases settings',
   },
 });

@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "app.components.DatabasesPage.header",
+    "defaultMessage": "This is the Databases page of the Settings Manager plugin!",
+    "message": ""
+  },
+  {
+    "id": "app.components.NotFoundPage.pageNotFound",
+    "defaultMessage": "Page not found.",
+    "message": ""
+  },
+  {
+    "id": "settings-manager.components.HomePage.header",
+    "defaultMessage": "This is HomePage components !"
+  }
+]
