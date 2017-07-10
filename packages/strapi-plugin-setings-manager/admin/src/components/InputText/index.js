@@ -11,13 +11,14 @@ import messages from './messages';
 import styles from './styles.scss';
 
 /*
-* InpuText
+* InputText
 * A customizable input
 * Settings :
 * - deactivateErrorHighlight
 * - noBootstrap // remove bootStrapClass
 * - overrideBootstrapGrid
 * - overrideBootstrapCol
+* - handleBur : override default handleBlur function
 */
 
 
@@ -32,7 +33,7 @@ class InputText extends React.Component { // eslint-disable-line react/prefer-st
 
   componentWillReceiveProps(nextProps) {
     if (this.props.errors !== nextProps.errors) {
-      const errors = _.isEmpty(nextProps.errors) ? nextProps.errors ? [] : false : nextProps.errors;
+      const errors = _.isEmpty(nextProps.errors) ? nextProps.errors === true ? [] : false : nextProps.errors;
       this.setState({ errors });
     }
   }
@@ -94,6 +95,7 @@ class InputText extends React.Component { // eslint-disable-line react/prefer-st
     const bootStrapClassDanger = !this.props.noBootstrap && !this.props.deactivateErrorHighlight && this.state.errors ? 'has-danger' : '';
     // use bootstrap class to display error
     const formError = !this.props.noBootstrap ? 'form-control-feedback' : '';
+    const placeholder = this.props.placeholder || `Change ${this.props.name} field`;
     return (
       <div className={`${styles.inputText} ${bootStrapClass} ${bootStrapClassDanger}`}>
         <label>{this.props.name}</label>
@@ -104,8 +106,8 @@ class InputText extends React.Component { // eslint-disable-line react/prefer-st
           onChange={this.props.handleChange}
           value={inputValue}
           type="text"
-          className={`form-control ${this.state.errors? 'form-control-danger' : ''}`}
-          placeholder={`Change ${this.props.name} field`}
+          className={`${this.props.noBootstrap? '' : 'form-control'} ${this.state.errors? 'form-control-danger' : ''}`}
+          placeholder={placeholder}
         />
         <small>{this.props.inputDescription}</small>
         {_.map(this.state.errors, (error, key) => (
@@ -122,7 +124,7 @@ InputText.propTypes = {
     React.PropTypes.array,
   ]),
   deactivateErrorHighlight: React.PropTypes.bool,
-  handleBur: React.PropTypes.func,
+  handleBlur: React.PropTypes.func,
   handleChange: React.PropTypes.func.isRequired,
   inputDescription: React.PropTypes.string,
   name: React.PropTypes.string.isRequired,
