@@ -103,6 +103,12 @@ class InputTextWithErrors extends React.Component { // eslint-disable-line react
           }
           break;
         }
+        case 'regex': {
+          if (!new RegExp(validationValue).test(value)) {
+            errors.push({ id: 'components.Input.error.validation.regex' });
+          }
+          break;
+        }
         default:
           errors = [];
       }
