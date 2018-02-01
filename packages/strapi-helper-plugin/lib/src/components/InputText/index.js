@@ -27,6 +27,7 @@ function InputText(props) {
           placeholder={message}
           style={props.style}
           tabIndex={props.tabIndex}
+          type="text"
           value={props.value}
         />
       )}
