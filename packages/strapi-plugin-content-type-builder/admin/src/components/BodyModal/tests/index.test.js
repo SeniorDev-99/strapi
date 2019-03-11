@@ -14,14 +14,4 @@ describe('<BodyModal />', () => {
 
     expect(wrapper.find(Child).exists()).toBe(true);
   });
-
-  it('should call the onSubmit prop correctly', () => {
-    const Child = () => <button type="submit">submit</button>;
-    const onSubmit = jest.fn();
-    const wrapper = shallow(<BodyModal onSubmit={onSubmit}><Child /></BodyModal>);
-    const form = wrapper.find('form');
-    form.simulate('submit');
-
-    expect(onSubmit).toHaveBeenCalled();
-  });
 });
