@@ -36,13 +36,13 @@ const translationMessages = reduce(
   },
   {},
 );
-const layout = (() => {
-  try {
-    return require('../../config/layout.js'); // eslint-disable-line import/no-unresolved
-  } catch (err) {
-    return null;
-  }
-})();
+// const layout = (() => {
+//   try {
+//     return require('../../config/layout.js'); // eslint-disable-line import/no-unresolved
+//   } catch (err) {
+//     return null;
+//   }
+// })();
 
 const injectedComponents = (() => {
   try {
@@ -80,7 +80,7 @@ const plugin = {
   id: pluginId,
   initializer,
   injectedComponents,
-  layout,
+  layout: null,
   lifecycles,
   leftMenuLinks: [],
   leftMenuSections: [],
