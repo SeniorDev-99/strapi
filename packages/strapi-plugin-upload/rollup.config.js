@@ -13,26 +13,26 @@ export default {
   output: [
     {
       exports: 'named',
-      file: `admin/dist/${pkg.name}.cjs.min.js`,
+      file: `admin/dist/${pkg.name}.cjs.js`,
       format: 'cjs',
       sourceMap: true,
       name: pkg.name,
-      compact: true,
+      // compact: true,
     },
     {
       exports: 'named',
       sourceMap: true,
-      file: `admin/dist/${pkg.name}.esm.min.js`,
+      file: `admin/dist/${pkg.name}.esm.js`,
       format: 'es',
       name: pkg.name,
-      compact: true,
+      // compact: true,
     },
   ],
 
   plugins: [
     postcss({
       modules: true,
-      minimize: true,
+      // minimize: true,
     }),
     url({
       limit: 10 * 1024,
@@ -45,12 +45,12 @@ export default {
     resolve(),
     json({
       exclude: 'node_modules/**',
-      compact: true, // Default: false
+      // compact: true, // Default: false
     }),
 
     svg(),
     require('rollup-plugin-sizes')(),
-    terser(),
+    // terser(),
   ],
 
   external: [
