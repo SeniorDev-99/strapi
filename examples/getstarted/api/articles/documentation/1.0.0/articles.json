@@ -510,21 +510,416 @@
     "schemas": {
       "Articles": {
         "required": [
-          "id"
+          "id",
+          "content"
         ],
         "properties": {
           "id": {
             "type": "string"
           },
           "content": {
-            "type": "integer"
+            "type": "string"
+          },
+          "content2": {
+            "type": "string"
+          },
+          "bro": {
+            "required": [
+              "id",
+              "content"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "content": {
+                "type": "string"
+              },
+              "content2": {
+                "type": "string"
+              },
+              "bro": {
+                "type": "string"
+              },
+              "bra": {
+                "type": "string"
+              },
+              "siblingArticles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "articles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "deluxeSiblingArticles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "deluxeArticles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "posts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "bra": {
+            "required": [
+              "id",
+              "content"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "content": {
+                "type": "string"
+              },
+              "content2": {
+                "type": "string"
+              },
+              "bro": {
+                "type": "string"
+              },
+              "bra": {
+                "type": "string"
+              },
+              "siblingArticles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "articles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "deluxeSiblingArticles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "deluxeArticles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "posts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "siblingArticles": {
+            "type": "array",
+            "items": {
+              "required": [
+                "id",
+                "content"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "content": {
+                  "type": "string"
+                },
+                "content2": {
+                  "type": "string"
+                },
+                "bro": {
+                  "type": "string"
+                },
+                "bra": {
+                  "type": "string"
+                },
+                "siblingArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "articles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "deluxeSiblingArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "deluxeArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "posts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "articles": {
+            "type": "array",
+            "items": {
+              "required": [
+                "id",
+                "content"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "content": {
+                  "type": "string"
+                },
+                "content2": {
+                  "type": "string"
+                },
+                "bro": {
+                  "type": "string"
+                },
+                "bra": {
+                  "type": "string"
+                },
+                "siblingArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "articles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "deluxeSiblingArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "deluxeArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "posts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "deluxeSiblingArticles": {
+            "type": "array",
+            "items": {
+              "required": [
+                "id",
+                "content"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "content": {
+                  "type": "string"
+                },
+                "content2": {
+                  "type": "string"
+                },
+                "bro": {
+                  "type": "string"
+                },
+                "bra": {
+                  "type": "string"
+                },
+                "siblingArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "articles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "deluxeSiblingArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "deluxeArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "posts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "deluxeArticles": {
+            "type": "array",
+            "items": {
+              "required": [
+                "id",
+                "content"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "content": {
+                  "type": "string"
+                },
+                "content2": {
+                  "type": "string"
+                },
+                "bro": {
+                  "type": "string"
+                },
+                "bra": {
+                  "type": "string"
+                },
+                "siblingArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "articles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "deluxeSiblingArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "deluxeArticles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "posts": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "posts": {
+            "type": "array",
+            "items": {
+              "required": [
+                "id"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "articles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
           }
         }
       },
       "NewArticles": {
+        "required": [
+          "content"
+        ],
         "properties": {
           "content": {
-            "type": "integer"
+            "type": "string"
+          },
+          "content2": {
+            "type": "string"
+          },
+          "bro": {
+            "type": "string"
+          },
+          "bra": {
+            "type": "string"
+          },
+          "siblingArticles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "articles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "deluxeSiblingArticles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "deluxeArticles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "posts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           }
         }
       }
