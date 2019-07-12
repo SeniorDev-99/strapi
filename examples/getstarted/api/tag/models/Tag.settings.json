@@ -16,8 +16,8 @@
     },
     "articles": {
       "collection": "article",
-      "via": "tags",
-      "dominant": true
+      "dominant": true,
+      "via": "tags"
     }
   }
 }
