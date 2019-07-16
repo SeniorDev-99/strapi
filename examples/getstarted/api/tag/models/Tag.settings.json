@@ -14,9 +14,8 @@
     "name": {
       "type": "string"
     },
-    "articles": {
-      "collection": "article",
-      "dominant": true,
+    "article": {
+      "model": "article",
       "via": "tags"
     }
   }
