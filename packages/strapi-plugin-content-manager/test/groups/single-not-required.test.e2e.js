@@ -8,7 +8,7 @@ let rq;
 describe.each([
   ['CONTENT MANAGER', '/content-manager/explorer/withgroup'],
   ['GENERATED API', '/withgroups'],
-])('[%s] => Non repeatable and Not required group for', (_, path) => {
+])('[%s] => Non repeatable and Not required group', (_, path) => {
   beforeAll(async () => {
     const token = await registerAndLogin();
     const authRq = createAuthRequest(token);
@@ -130,6 +130,33 @@ describe.each([
   });
 
   describe('PUT entry', () => {
+    test.each([[], 'someString', 128219, false])(
+      'Throws when sending invalid updated field %p',
+      async value => {
+        const res = await rq.post('/', {
+          body: {
+            field: {
+              name: 'someString',
+            },
+          },
+        });
+
+        const updateRes = await rq.put(`/${res.body.id}`, {
+          body: {
+            field: value,
+          },
+        });
+
+        expect(updateRes.statusCode).toBe(400);
+
+        // shouldn't have been updated
+        const getRes = await rq.get(`/${res.body.id}`);
+
+        expect(getRes.statusCode).toBe(200);
+        expect(getRes.body).toEqual(res.body);
+      }
+    );
+
     test('Keeps the previous value if group not sent', async () => {
       const res = await rq.post('/', {
         body: {
